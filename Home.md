@@ -1,1 +1,1 @@
-Welcome to the teja wiki!
+[second](second)Welcome to the teja wiki!
